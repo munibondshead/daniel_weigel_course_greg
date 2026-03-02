@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: demo # The logical name for the source
+    database: demo  # Optional: The database name in your warehouse
+    schema: demo_schema # The schema name in your warehouse (defaults to 'name' if omitted)
+    tables:
+      - name: bike    # The table name as it exists in the database
+      - name: weather
+        
